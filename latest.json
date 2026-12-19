@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-18T15:00:22.664361+00:00",
+  "generated_at_utc": "2026-12-19T14:10:38.470566+00:00",
   "execution_environment": "github_actions",
   "scrapy_cloud_job": false,
   "sources_configured": 1,
@@ -16,7 +16,7 @@
       "url": "https://quickom.net/event/sea-novation-7179",
       "event_datetime": "2026-11-12T18:30:00+07:00",
       "registration_deadline_original": "2026-11-11",
-      "checked_at_utc": "2026-12-18T15:00:22.664361+00:00",
+      "checked_at_utc": "2026-12-19T14:10:38.470566+00:00",
       "registration_status": "EVENT_ENDED",
       "status_confidence": "event_datetime_passed",
       "manual_review_required": false,
